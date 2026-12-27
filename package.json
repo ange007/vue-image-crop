@@ -1,0 +1,76 @@
+{
+  "name": "vue-image-crop",
+  "version": "0.1.0",
+  "description": "Framework-light image cropper + uploader modal for Vue 2.6+/3 (cropperjs-based)",
+  "type": "module",
+  "main": "dist/vue-image-crop.cjs.js",
+  "module": "dist/vue-image-crop.es.js",
+  "types": "index.d.ts",
+  "style": "dist/style.css",
+  "sideEffects": [
+    "**/*.vue",
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./dist/vue-image-crop.es.js",
+      "require": "./dist/vue-image-crop.cjs.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "vue",
+    "vue2",
+    "vue3",
+    "image",
+    "cropper",
+    "cropperjs",
+    "upload"
+  ],
+  "author": "ange007",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ange007/vue-image-crop.git"
+  },
+  "homepage": "https://github.com/ange007/vue-image-crop#readme",
+  "bugs": {
+    "url": "https://github.com/ange007/vue-image-crop/issues"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build:lib": "vite build --config vite.config.lib.ts",
+    "build": "npm run build:lib",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "cropperjs": "^1.5.12",
+    "mime": "^3.0.0"
+  },
+  "peerDependencies": {
+    "vue": "^2.6.0 || ^3.0.0",
+    "bootstrap-vue": "^2.0.0",
+    "bootstrap-vue-next": "^0.20.0 || ^0.30.0 || ^0.40.0"
+  },
+  "peerDependenciesMeta": {
+    "bootstrap-vue": {
+      "optional": true
+    },
+    "bootstrap-vue-next": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue2": "^2.3.1",
+    "sass": "^1.101.0",
+    "vite": "^5.0.0",
+    "vue": "^2.7.16"
+  }
+}
